@@ -48,3 +48,23 @@ Se presenta la simulación de la pérdida de masa de hojarasca de aliso durante 
 *Nota. Se utilizaron constantes de descomposición ilustrativas de Yoon et al. (2014).*
 
 **Interpretación de la prueba preliminar.** A los 180 días quedan aproximadamente 55,9 g de hojarasca en el escenario de suelo húmedo y 77,1 g en el escenario de suelo seco, lo que representa una diferencia de 21,2 g. El tiempo estimado para perder el 50 % de la masa inicial es de 214 días en suelo húmedo y 479 días en suelo seco. Por tanto, ninguno de los escenarios alcanza la pérdida de la mitad de la masa dentro de los seis meses simulados, aunque la descomposición es más rápida en el suelo húmedo.
+
+
+Ejercicio en Google Colab y GitHub
+Sombra de árboles. Antes de ejecutar el cuaderno se predijo que la sombra se acortaría al subir el Sol de 20° a 60°. La elevación solar es el ángulo entre el horizonte y la dirección del Sol; la relación es L = h / tan(α).
+Elevación solar
+Elevación solar	Árbol de 6 m	Árbol de 9 m
+20°	16,48 m	24,73 m
+40°	7,15 m	10,73 m
+60°	3,46 m	5,20 m
+Tabla 1. Longitud de la sombra según la altura del árbol y la elevación solar.
+
+![Altura arbol 9m](<Altura arbol 9m.png>)
+
+![Altura arbol 6m](<Altura arbol 6m.png>)
+
+Figura 2. Sombra proyectada por un árbol de 6 m - y árbol de 9 m.
+Interpretación del grupo
+Para una elevación solar de 40°, la sombra del árbol de 6 m mide 7,15 m, mientras que la del de 9 m mide 10,73 m. La diferencia es de 3,58 m.
+Se mantuvieron constantes la elevación solar, los ángulos evaluados, la inclinación del terreno (horizontal), la luz solar directa y la fórmula utilizada. Únicamente se modificó la altura del árbol, de 6 a 9 m.
+El ancho de la copa es importante para determinar el área total de sombra sobre los cultivos, sobre todo con surcos cercanos o sombras superpuestas.
