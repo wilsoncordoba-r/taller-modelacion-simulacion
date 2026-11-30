@@ -37,6 +37,14 @@ Resultado general: Se espera identificar cuál de las dos condiciones de humedad
 
 **Resultados:**
 
+## Descomposición de hojarasca de aliso
+
+Se presenta la simulación de la pérdida de masa de hojarasca de aliso durante 180 días, comparando dos condiciones de humedad del suelo: húmedo y seco.
+
+### Gráfica de resultados
+
+![Descomposición de hojarasca de aliso](descomposicion_hojarasca.png)
+
 ### Figura 1. Masa remanente simulada con `ode45` en MATLAB
 
 *Nota. Se utilizaron constantes de descomposición ilustrativas de Yoon et al. (2014); no corresponden a mediciones realizadas en Pasto.*
