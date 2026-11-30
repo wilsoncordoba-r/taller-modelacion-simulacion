@@ -31,7 +31,7 @@ Para representar la descomposición de la hojarasca de aliso (*Alnus acuminata*)
 
 ![Ecuación diferencial](Ecuacion%20diferencial.png)
 
-Donde \(M\) representa la masa restante de hojarasca (g), \(t\) corresponde al tiempo (días) y \(k\) es la constante de descomposición (días⁻¹).
+**Donde:** \(M\) representa la masa restante de hojarasca (g), \(t\) corresponde al tiempo (días) y \(k\) es la constante de descomposición (días⁻¹).
 
 La solución matemática del modelo se expresa mediante:
 
@@ -39,17 +39,42 @@ La solución matemática del modelo se expresa mediante:
 
 ![Solución matemática](Solucion%20matematica.png)
 
-Donde \(M_0\) corresponde a la masa inicial de hojarasca. Para calcular el tiempo necesario para perder el 50 % de la masa inicial, se emplea:
+**Donde:** \(M_0\) corresponde a la masa inicial de hojarasca. Para calcular el tiempo necesario para perder el 50 % de la masa inicial, se emplea:
 
 **Cálculo del tiempo de vida media**
 
 ![Cálculo de tiempo de vida media](Calculo%20de%20tiempo%20de%20vida%20media.png)
 
+**Donde:**
+
+- $t_{1/2}$: tiempo de vida media de la hojarasca (días).
+- $\ln(2)$: logaritmo natural de 2 (aproximadamente 0,693).
+- $k$: constante de descomposición de la hojarasca (días$^{-1}$).
+
+**Interpretación:** El tiempo de vida media representa el periodo necesario para que la masa inicial de hojarasca se reduzca al 50 % de su valor.
+
 La simulación se realizó en MATLAB mediante la función `ode45`, utilizando una masa inicial de 100 g y dos constantes de descomposición diferentes para representar las condiciones de suelo húmedo y seco.
 
 ### Código de simulación en MATLAB
-
 Se utilizó el siguiente código para resolver la ecuación diferencial, comparar los dos escenarios y calcular los resultados al finalizar los 180 días.
+>> m0 = 100;                         % masa inicial (g), igual en ambos escenarios
+k_h = 1.181/365;                  % d^-1, suelo húmedo (ILUSTRATIVO: reemplazar por k medido)
+k_s = 0.528/365;                  % d^-1, suelo seco   (ILUSTRATIVO)
+tspan = [0 180];                  % seis meses, en días
+
+[t1,m1] = ode45(@(t,m) -k_h*m, tspan, m0);
+[t2,m2] = ode45(@(t,m) -k_s*m, tspan, m0);
+
+plot(t1,m1,'b',t2,m2,'r'); grid on
+xlabel('Tiempo (días)'); ylabel('Masa restante (g)')
+legend('Suelo húmedo','Suelo seco')
+title('Descomposición de hojarasca de aliso, dos condiciones de humedad')
+
+fprintf('Masa a 180 d: húmedo %.1f g, seco %.1f g\n', m1(end), m2(end));
+fprintf('Vida media: húmedo %.0f d, seco %.0f d\n', log(2)/k_h, log(2)/k_s);
+Masa a 180 d: húmedo 55.9 g, seco 77.1 g
+Vida media: húmedo 214 d, seco 479 d
+>> 
 
 **Resultados esperados:**
 
