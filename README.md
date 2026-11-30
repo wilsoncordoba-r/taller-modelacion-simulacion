@@ -62,7 +62,7 @@ Tabla 1. Longitud de la sombra según la altura del árbol y la elevación solar
 ![Altura arbol 9m](<Altura arbol 9m.png>)
 
 ![Altura arbol 6m](<Altura arbol 6m.png>)
-Figura 2. Sombra proyectada por un árbol de 6 m - y árbol de 9 m.
+**Figura 2.** Sombra proyectada por un árbol de altura 6 m  y de 9 m.
 
 **Interpretación del grupo**
 
