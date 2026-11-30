@@ -23,7 +23,8 @@ Se mantendrán constantes la especie de hojarasca, la masa inicial y el periodo 
 
 MATLAB, mediante la función `ode45`, para simular la pérdida de masa de hojarasca a través del tiempo.
 
-Resultados esperados
+**Resultados esperados:**
+
 Objetivo específico 1. Estimar las constantes de descomposición de la hojarasca en condiciones de suelo húmedo y seco.
 
 Se espera obtener una tabla con los registros de masa restante de la hojarasca en los dos escenarios, correspondientes a los días 30, 60, 90, 120 y 180. A partir de estos datos se estimarán las constantes de descomposición (k) para cada condición de humedad. También se espera obtener una comparación entre los valores observados y los estimados, que permita evaluar qué tan bien representa el modelo el proceso de descomposición.
