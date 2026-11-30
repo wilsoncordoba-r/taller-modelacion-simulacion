@@ -4,13 +4,13 @@
 
 ## Investigación seleccionada
 
-**Enfoque:** Modelado de flujos mediante ecuaciones diferenciales en MATLAB (`ode45`).
+**Enfoque:** Modelación de la descomposición de hojarasca mediante ecuaciones diferenciales en MATLAB (`ode45`).
 
 **Lugar:** Granja Botana, Pasto, Nariño, Colombia.
 
 ### Pregunta de investigación
 
-¿Cuánto tiempo tardaría en perder la mitad de su masa la hojarasca de aliso (*Alnus acuminata*) en un suelo húmedo y en uno seco de la granja Botana, Pasto, durante seis meses, utilizando constantes de descomposición medidas en cada condición?
+¿Cuánto tiempo tardaría en perder la mitad de su masa la hojarasca de aliso (*Alnus acuminata*) en un suelo húmedo y en uno seco de la granja Botana, Pasto, durante seis meses, utilizando constantes ilustrativas de descomposición en cada condición?
 
 ### Escenarios de comparación
 
@@ -57,24 +57,36 @@ La simulación se realizó en MATLAB mediante la función `ode45`, utilizando un
 
 ### Código de simulación en MATLAB
 Se utilizó el siguiente código para resolver la ecuación diferencial, comparar los dos escenarios y calcular los resultados al finalizar los 180 días.
->> m0 = 100;                         % masa inicial (g), igual en ambos escenarios
-k_h = 1.181/365;                  % d^-1, suelo húmedo (ILUSTRATIVO: reemplazar por k medido)
-k_s = 0.528/365;                  % d^-1, suelo seco   (ILUSTRATIVO)
-tspan = [0 180];                  % seis meses, en días
 
+
+```matlab
+% Masa inicial (g), igual en ambos escenarios
+m0 = 100;
+
+% Constantes de descomposición (d^-1)
+k_h = 1.181/365;  % Suelo húmedo (ILUSTRATIVO)
+k_s = 0.528/365;  % Suelo seco (ILUSTRATIVO)
+
+% Periodo de simulación: 180 días
+tspan = [0 180];
+
+% Resolución de las ecuaciones diferenciales mediante ode45
 [t1,m1] = ode45(@(t,m) -k_h*m, tspan, m0);
 [t2,m2] = ode45(@(t,m) -k_s*m, tspan, m0);
 
-plot(t1,m1,'b',t2,m2,'r'); grid on
-xlabel('Tiempo (días)'); ylabel('Masa restante (g)')
-legend('Suelo húmedo','Suelo seco')
-title('Descomposición de hojarasca de aliso, dos condiciones de humedad')
+% Gráfica comparativa
+plot(t1,m1,'b',t2,m2,'r');
+grid on
+xlabel('Tiempo (días)');
+ylabel('Masa restante (g)');
+legend('Suelo húmedo','Suelo seco');
+title('Descomposición de hojarasca de aliso, dos condiciones de humedad');
 
+% Resultados de la simulación
 fprintf('Masa a 180 d: húmedo %.1f g, seco %.1f g\n', m1(end), m2(end));
 fprintf('Vida media: húmedo %.0f d, seco %.0f d\n', log(2)/k_h, log(2)/k_s);
-Masa a 180 d: húmedo 55.9 g, seco 77.1 g
-Vida media: húmedo 214 d, seco 479 d
->> 
+```
+
 
 **Resultados esperados:**
 
@@ -88,8 +100,8 @@ Se espera obtener una gráfica que represente la disminución de la masa de hoja
 
 Resultado general: Se espera identificar cuál de las dos condiciones de humedad favorece una descomposición más rápida de la hojarasca de aliso y establecer las diferencias en la masa restante y el tiempo de descomposición.
 
-## Descomposición de hojarasca de aliso
 
+## Descomposición de hojarasca de aliso
 Se presenta la simulación de la pérdida de masa de hojarasca de aliso durante un periodo de 180 días, comparando dos condiciones de humedad del suelo: húmedo y seco.
 
 ### Gráfica de resultados
