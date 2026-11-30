@@ -27,23 +27,23 @@ MATLAB, mediante la función `ode45`, para simular la pérdida de masa de hojara
 
 Para representar la descomposición de la hojarasca de aliso (*Alnus acuminata*), se utilizó un modelo exponencial de primer orden, basado en una ecuación diferencial que describe la disminución de la masa a través del tiempo:
 
-\[
-\frac{dM}{dt}=-kM
-\]
+**Ecuación diferencial del modelo**
+
+![Ecuación diferencial](Ecuacion%20diferencial.png)
 
 Donde \(M\) representa la masa restante de hojarasca (g), \(t\) corresponde al tiempo (días) y \(k\) es la constante de descomposición (días⁻¹).
 
 La solución matemática del modelo se expresa mediante:
 
-\[
-M(t)=M_0e^{-kt}
-\]
+**Solución matemática**
+
+![Solución matemática](Solucion%20matematica.png)
 
 Donde \(M_0\) corresponde a la masa inicial de hojarasca. Para calcular el tiempo necesario para perder el 50 % de la masa inicial, se emplea:
 
-\[
-t_{1/2}=\frac{\ln(2)}{k}
-\]
+**Cálculo del tiempo de vida media**
+
+![Cálculo de tiempo de vida media](Calculo%20de%20tiempo%20de%20vida%20media.png)
 
 La simulación se realizó en MATLAB mediante la función `ode45`, utilizando una masa inicial de 100 g y dos constantes de descomposición diferentes para representar las condiciones de suelo húmedo y seco.
 
