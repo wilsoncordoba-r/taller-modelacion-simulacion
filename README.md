@@ -54,12 +54,6 @@ Ejercicio en Google Colab y GitHub
 Sombra de árboles. Antes de ejecutar el cuaderno se predijo que la sombra se acortaría al subir el Sol de 20° a 60°. La elevación solar es el ángulo entre el horizonte y la dirección del Sol; la relación es L = h / tan(α).
 Elevación solar
 
-Elevación solar	  Árbol de 6 m	  Árbol de 9 m
-20°  	16,48 m	  24,73 m
-40°	  7,15 m	  10,73 m
-60°	  3,46 m	  5,20 m
-
-
 **Tabla 1.** Longitud de la sombra según la altura del árbol y la elevación solar.
 
 | Elevación solar | Árbol de 6 m | Árbol de 9 m |
@@ -68,8 +62,6 @@ Elevación solar	  Árbol de 6 m	  Árbol de 9 m
 | 40°             | 7,15 m       | 10,73 m      |
 | 60°             | 3,46 m       | 5,20 m       |
 
-
-Tabla 1. Longitud de la sombra según la altura del árbol y la elevación solar.
 
 ![Altura arbol 9m](<Altura arbol 9m.png>)
 
