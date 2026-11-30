@@ -2,7 +2,7 @@
 **Taller Final De Modelación y Simulación – Ingeniería Agroforestal UDENAR - Wilson Córdoba**
 # Taller Final De Modelación y Simulación
 
-## Investigación seleccionada
+## Investigación seleccionada 'Enfoque 3: Modelado de flujos (MATLAB, ode45)'
 
 **Enfoque:** Modelación de la descomposición de hojarasca mediante ecuaciones diferenciales en MATLAB (`ode45`).
 
