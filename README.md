@@ -35,18 +35,16 @@ Se espera obtener una gráfica que represente la disminución de la masa de hoja
 
 Resultado general: Se espera identificar cuál de las dos condiciones de humedad favorece una descomposición más rápida de la hojarasca de aliso y establecer las diferencias en la masa restante y el tiempo de descomposición.
 
-**Resultados:**
-
 ## Descomposición de hojarasca de aliso
 
-Se presenta la simulación de la pérdida de masa de hojarasca de aliso durante 180 días, comparando dos condiciones de humedad del suelo: húmedo y seco.
+Se presenta la simulación de la pérdida de masa de hojarasca de aliso durante un periodo de 180 días, comparando dos condiciones de humedad del suelo: húmedo y seco.
 
 ### Gráfica de resultados
 
-![Descomposición de hojarasca de aliso](descomposicion_hojarasca.png)
+![Descomposición de hojarasca de aliso](grafica_descomposicion_hojarasca.png)
 
-### Figura 1. Masa remanente simulada con `ode45` en MATLAB
+**Figura 1.** Masa remanente de hojarasca simulada bajo dos condiciones de humedad del suelo. con `ode45` en MATLAB
 
-*Nota. Se utilizaron constantes de descomposición ilustrativas de Yoon et al. (2014); no corresponden a mediciones realizadas en Pasto.*
+*Nota. Se utilizaron constantes de descomposición ilustrativas de Yoon et al. (2014).*
 
 **Interpretación de la prueba preliminar.** A los 180 días quedan aproximadamente 55,9 g de hojarasca en el escenario de suelo húmedo y 77,1 g en el escenario de suelo seco, lo que representa una diferencia de 21,2 g. El tiempo estimado para perder el 50 % de la masa inicial es de 214 días en suelo húmedo y 479 días en suelo seco. Por tanto, ninguno de los escenarios alcanza la pérdida de la mitad de la masa dentro de los seis meses simulados, aunque la descomposición es más rápida en el suelo húmedo.
