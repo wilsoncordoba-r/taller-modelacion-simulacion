@@ -87,7 +87,6 @@ fprintf('Masa a 180 d: húmedo %.1f g, seco %.1f g\n', m1(end), m2(end));
 fprintf('Vida media: húmedo %.0f d, seco %.0f d\n', log(2)/k_h, log(2)/k_s);
 ```
 
-
 Masa a 180 d: húmedo 55.9 g, seco 77.1 g
 Vida media: húmedo 214 d, seco 479 d
 
@@ -100,6 +99,7 @@ Se espera obtener una tabla con los registros de masa restante de la hojarasca e
 Se espera obtener una gráfica que represente la disminución de la masa de hojarasca durante los 180 días, comparando el escenario de suelo húmedo con el de suelo seco. Además, se calculará la masa restante al finalizar el periodo y el tiempo estimado para que la hojarasca pierda la mitad de su masa inicial. Estos resultados permitirán determinar cómo influye la humedad del suelo en la velocidad de descomposición.
 
 Resultado general: Se espera identificar cuál de las dos condiciones de humedad favorece una descomposición más rápida de la hojarasca de aliso y establecer las diferencias en la masa restante y el tiempo de descomposición.
+
 
 **Resultados Obtenidos:**
 ## Descomposición de hojarasca de aliso
@@ -140,3 +140,13 @@ Para una elevación solar de 40°, la sombra del árbol de 6 m mide 7,15 m, mien
 Se mantuvieron constantes la elevación solar, los ángulos evaluados, la inclinación del terreno (horizontal), la luz solar directa y la fórmula utilizada. Únicamente se modificó la altura del árbol, de 6 a 9 m.
 
 El ancho de la copa es importante para determinar el área total de sombra sobre los cultivos, sobre todo con surcos cercanos o sombras superpuestas.
+
+
+**Referencias bibliográficas**
+
+Cortés, C., Bernal, J., Díaz, E., & Méndez, J. (2013). Uso del modelo AquaCrop para estimar rendimientos para el cultivo de papa en los departamentos de Cundinamarca y Boyacá. Organización de las Naciones Unidas para la Alimentación y la Agricultura. https://fao.org/4/i3428s/i3428s.pdf
+Mantino, A., Pecchioni, G., Tozzini, C., Mele, M., & Ragaglini, G. (2023). Agronomic performance of soybean and sorghum in a short rotation poplar coppice alley-cropping system under Mediterranean conditions. Agroforestry Systems, 97(4), 1025–1039. https://doi.org/10.1007/s10457-023-00845-z
+Moorhead, D., Lashermes, G., Recous, S., & Bertrand, I. (2014). Interacting microbe and litter quality controls on litter decomposition: A modeling analysis. PLoS ONE, 9(9), e108769. https://doi.org/10.1371/journal.pone.0108769
+Olson, J. S. (1963). Energy storage and the balance of producers and decomposers in ecological systems. Ecology, 44(2), 322–331. https://doi.org/10.2307/1932179
+UMEP. (s. f.). Daily shading [Tutorial]. UMEP Tutorials. https://umep-docs.readthedocs.io/projects/tutorial/en/latest/Tutorials/DailyShading.html
+Yoon, T. K., Noh, N. J., Han, S., Lee, J., & Son, Y. (2014). Soil moisture effects on leaf litter decomposition and soil carbon dioxide efflux in wetland and upland forests. Soil Science Society of America Journal, 78(5), 1804–1816. https://qspace.qu.edu.qa/handle/10576/4623
