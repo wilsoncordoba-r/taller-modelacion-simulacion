@@ -64,7 +64,9 @@ Tabla 1. Longitud de la sombra según la altura del árbol y la elevación solar
 ![Altura arbol 6m](<Altura arbol 6m.png>)
 
 Figura 2. Sombra proyectada por un árbol de 6 m - y árbol de 9 m.
-Interpretación del grupo
+**Interpretación del grupo**
 Para una elevación solar de 40°, la sombra del árbol de 6 m mide 7,15 m, mientras que la del de 9 m mide 10,73 m. La diferencia es de 3,58 m.
+
 Se mantuvieron constantes la elevación solar, los ángulos evaluados, la inclinación del terreno (horizontal), la luz solar directa y la fórmula utilizada. Únicamente se modificó la altura del árbol, de 6 a 9 m.
+
 El ancho de la copa es importante para determinar el área total de sombra sobre los cultivos, sobre todo con surcos cercanos o sombras superpuestas.
