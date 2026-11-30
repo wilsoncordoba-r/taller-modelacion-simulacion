@@ -101,8 +101,8 @@ Se espera obtener una gráfica que represente la disminución de la masa de hoja
 Resultado general: Se espera identificar cuál de las dos condiciones de humedad favorece una descomposición más rápida de la hojarasca de aliso y establecer las diferencias en la masa restante y el tiempo de descomposición.
 
 
-**Resultados Obtenidos:**
-## Descomposición de hojarasca de aliso
+##**Resultados Obtenidos:**
+**Descomposición de hojarasca de aliso**
 Se presenta la simulación de la pérdida de masa de hojarasca de aliso durante un periodo de 180 días, comparando dos condiciones de humedad del suelo: húmedo y seco.
 
 ### Gráfica de resultados
