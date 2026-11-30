@@ -145,8 +145,12 @@ El ancho de la copa es importante para determinar el área total de sombra sobre
 **Referencias bibliográficas**
 
 Cortés, C., Bernal, J., Díaz, E., & Méndez, J. (2013). Uso del modelo AquaCrop para estimar rendimientos para el cultivo de papa en los departamentos de Cundinamarca y Boyacá. Organización de las Naciones Unidas para la Alimentación y la Agricultura. https://fao.org/4/i3428s/i3428s.pdf
+
 Mantino, A., Pecchioni, G., Tozzini, C., Mele, M., & Ragaglini, G. (2023). Agronomic performance of soybean and sorghum in a short rotation poplar coppice alley-cropping system under Mediterranean conditions. Agroforestry Systems, 97(4), 1025–1039. https://doi.org/10.1007/s10457-023-00845-z
+
 Moorhead, D., Lashermes, G., Recous, S., & Bertrand, I. (2014). Interacting microbe and litter quality controls on litter decomposition: A modeling analysis. PLoS ONE, 9(9), e108769. https://doi.org/10.1371/journal.pone.0108769
 Olson, J. S. (1963). Energy storage and the balance of producers and decomposers in ecological systems. Ecology, 44(2), 322–331. https://doi.org/10.2307/1932179
+
 UMEP. (s. f.). Daily shading [Tutorial]. UMEP Tutorials. https://umep-docs.readthedocs.io/projects/tutorial/en/latest/Tutorials/DailyShading.html
+
 Yoon, T. K., Noh, N. J., Han, S., Lee, J., & Son, Y. (2014). Soil moisture effects on leaf litter decomposition and soil carbon dioxide efflux in wetland and upland forests. Soil Science Society of America Journal, 78(5), 1804–1816. https://qspace.qu.edu.qa/handle/10576/4623
