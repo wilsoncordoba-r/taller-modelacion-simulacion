@@ -41,7 +41,7 @@ Se presenta la simulación de la pérdida de masa de hojarasca de aliso durante 
 
 ### Gráfica de resultados
 
-![Descomposición de hojarasca de aliso](grafica_descomposicion_hojarasca.png)
+![Gráfica de descomposición de hojarasca](<Gráfica de descomposición de hojarasca.png>)
 
 **Figura 1.** Masa remanente de hojarasca simulada bajo dos condiciones de humedad del suelo. con `ode45` en MATLAB
 
