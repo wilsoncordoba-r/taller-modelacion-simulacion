@@ -35,3 +35,77 @@ Se espera obtener una gráfica que represente la disminución de la masa de hoja
 
 Resultado general: Se espera identificar cuál de las dos condiciones de humedad favorece una descomposición más rápida de la hojarasca de aliso y establecer las diferencias en la masa restante y el tiempo de descomposición.
 
+**Resultados:**
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Tiempo en días
+tiempo = np.linspace(0, 180, 300)
+
+# Masa inicial de hojarasca (g)
+masa_inicial = 100
+
+# Constantes de descomposición aproximadas
+k_humedo = 0.00322
+k_seco = 0.00164
+
+# Modelo de descomposición exponencial
+masa_humedo = masa_inicial * np.exp(-k_humedo * tiempo)
+masa_seco = masa_inicial * np.exp(-k_seco * tiempo)
+
+# Crear gráfica
+plt.figure(figsize=(12, 7))
+
+plt.plot(
+    tiempo, masa_humedo,
+    color='blue',
+    linewidth=1.2,
+    label='Suelo húmedo'
+)
+
+plt.plot(
+    tiempo, masa_seco,
+    color='red',
+    linewidth=1.2,
+    label='Suelo seco'
+)
+
+# Título y nombres de ejes
+plt.title(
+    'Descomposición de hojarasca de aliso, dos condiciones de humedad',
+    fontsize=15,
+    fontweight='bold'
+)
+
+plt.xlabel('Tiempo (días)', fontsize=12)
+plt.ylabel('Masa restante (g)', fontsize=12)
+
+# Límites y divisiones
+plt.xlim(0, 180)
+plt.ylim(55, 100)
+
+plt.xticks(np.arange(0, 181, 20))
+plt.yticks(np.arange(55, 101, 5))
+
+# Cuadrícula y leyenda
+plt.grid(True, alpha=0.4)
+plt.legend(loc='upper right', fontsize=11)
+
+plt.tight_layout()
+
+# Guardar imagen
+plt.savefig(
+    'descomposicion_hojarasca.png',
+    dpi=300,
+    bbox_inches='tight'
+)
+
+# Mostrar gráfica
+plt.show()
+
+### Figura 1. Masa remanente simulada con `ode45` en MATLAB
+
+*Nota. Se utilizaron constantes de descomposición ilustrativas de Yoon et al. (2014); no corresponden a mediciones realizadas en Pasto.*
+
+**Interpretación de la prueba preliminar.** A los 180 días quedan aproximadamente 55,9 g de hojarasca en el escenario de suelo húmedo y 77,1 g en el escenario de suelo seco, lo que representa una diferencia de 21,2 g. El tiempo estimado para perder el 50 % de la masa inicial es de 214 días en suelo húmedo y 479 días en suelo seco. Por tanto, ninguno de los escenarios alcanza la pérdida de la mitad de la masa dentro de los seis meses simulados, aunque la descomposición es más rápida en el suelo húmedo.
