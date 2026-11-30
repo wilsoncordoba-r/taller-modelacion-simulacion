@@ -154,3 +154,14 @@ Olson, J. S. (1963). Energy storage and the balance of producers and decomposers
 UMEP. (s. f.). Daily shading [Tutorial]. UMEP Tutorials. https://umep-docs.readthedocs.io/projects/tutorial/en/latest/Tutorials/DailyShading.html
 
 Yoon, T. K., Noh, N. J., Han, S., Lee, J., & Son, Y. (2014). Soil moisture effects on leaf litter decomposition and soil carbon dioxide efflux in wetland and upland forests. Soil Science Society of America Journal, 78(5), 1804–1816. https://qspace.qu.edu.qa/handle/10576/4623
+
+
+---
+
+**Universidad de Nariño** | Facultad de Ciencias Agrícolas  
+Programa de Ingeniería Agroforestal | Modelación y Simulación
+
+**Estudiante:** Wilson Córdoba – 219108080  
+**Docente:** Jerson Rosero
+
+Pasto, Nariño – Noviembre de 2026
