@@ -1,6 +1,6 @@
 # Taller-Modelacion-Y-Simulacion
-**Taller final de Modelación y Simulación – Ingeniería Agroforestal UDENAR - Wilson Córdoba**
-# Taller final de Modelación y Simulación
+**Taller Final De Modelación y Simulación – Ingeniería Agroforestal UDENAR - Wilson Córdoba**
+# Taller Final De Modelación y Simulación
 
 ## Investigación seleccionada
 
